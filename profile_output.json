@@ -1,0 +1,231 @@
+{
+  "status": 200,
+  "likelihood": 9,
+  "data": {
+    "id": "FL401tgtIlMtO3AG9GBxwA_0000",
+    "full_name": "manasi kale",
+    "first_name": "manasi",
+    "middle_initial": null,
+    "middle_name": null,
+    "last_initial": "k",
+    "last_name": "kale",
+    "sex": "female",
+    "birth_year": false,
+    "birth_date": false,
+    "linkedin_url": "linkedin.com/in/manasi-kale-mansi2806",
+    "linkedin_username": "manasi-kale-mansi2806",
+    "linkedin_id": "818359359",
+    "facebook_url": null,
+    "facebook_username": null,
+    "facebook_id": null,
+    "twitter_url": null,
+    "twitter_username": null,
+    "github_url": null,
+    "github_username": null,
+    "work_email": false,
+    "personal_emails": false,
+    "recommended_personal_email": false,
+    "mobile_phone": false,
+    "industry": null,
+    "job_title": "ai / ml engineer",
+    "job_title_role": "engineering",
+    "job_title_sub_role": "data_science",
+    "job_title_class": "research_and_development",
+    "job_title_levels": [],
+    "job_company_id": "WkcRDBMMoFUrHhFA3nnbPAFPUjUg",
+    "job_company_name": "ltimindtree",
+    "job_company_website": "ltimindtree.com",
+    "job_company_size": "10001+",
+    "job_company_founded": null,
+    "job_company_industry": "information technology and services",
+    "job_company_linkedin_url": "linkedin.com/company/ltimindtree",
+    "job_company_linkedin_id": "86813252",
+    "job_company_facebook_url": "facebook.com/ltimindtree",
+    "job_company_twitter_url": "twitter.com/ltimindtreeofcl",
+    "job_company_location_name": "sakinaka, maharashtra, india",
+    "job_company_location_locality": "sakinaka",
+    "job_company_location_metro": null,
+    "job_company_location_region": "maharashtra",
+    "job_company_location_geo": "18.98,72.83",
+    "job_company_location_street_address": null,
+    "job_company_location_address_line_2": null,
+    "job_company_location_postal_code": "400072",
+    "job_company_location_country": "india",
+    "job_company_location_continent": "asia",
+    "job_last_changed": "2025-09-01",
+    "job_last_verified": "2025-11-21",
+    "job_start_date": "2022-08",
+    "location_name": true,
+    "location_locality": true,
+    "location_metro": false,
+    "location_region": true,
+    "location_country": "india",
+    "location_continent": "asia",
+    "location_street_address": false,
+    "location_address_line_2": null,
+    "location_postal_code": false,
+    "location_geo": true,
+    "location_last_updated": "2025-11-21",
+    "phone_numbers": false,
+    "emails": false,
+    "interests": [],
+    "skills": [],
+    "location_names": true,
+    "regions": true,
+    "countries": [
+      "india"
+    ],
+    "street_addresses": false,
+    "experience": [
+      {
+        "company": {
+          "name": "ltimindtree",
+          "size": "10001+",
+          "id": "WkcRDBMMoFUrHhFA3nnbPAFPUjUg",
+          "founded": null,
+          "industry": "information technology and services",
+          "location": {
+            "name": "sakinaka, maharashtra, india",
+            "locality": "sakinaka",
+            "region": "maharashtra",
+            "metro": null,
+            "country": "india",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "400072",
+            "geo": "18.98,72.83"
+          },
+          "linkedin_url": "linkedin.com/company/ltimindtree",
+          "linkedin_id": "86813252",
+          "facebook_url": "facebook.com/ltimindtree",
+          "twitter_url": "twitter.com/ltimindtreeofcl",
+          "website": "ltimindtree.com"
+        },
+        "location_names": [],
+        "end_date": null,
+        "start_date": "2022-08",
+        "title": {
+          "name": "ai / ml engineer",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "data_science",
+          "levels": []
+        },
+        "is_primary": true
+      },
+      {
+        "company": {
+          "name": "ltimindtree",
+          "size": "10001+",
+          "id": "WkcRDBMMoFUrHhFA3nnbPAFPUjUg",
+          "founded": null,
+          "industry": "information technology and services",
+          "location": {
+            "name": "sakinaka, maharashtra, india",
+            "locality": "sakinaka",
+            "region": "maharashtra",
+            "metro": null,
+            "country": "india",
+            "continent": "asia",
+            "street_address": null,
+            "address_line_2": null,
+            "postal_code": "400072",
+            "geo": "18.98,72.83"
+          },
+          "linkedin_url": "linkedin.com/company/ltimindtree",
+          "linkedin_id": "86813252",
+          "facebook_url": "facebook.com/ltimindtree",
+          "twitter_url": "twitter.com/ltimindtreeofcl",
+          "website": "ltimindtree.com"
+        },
+        "location_names": [],
+        "end_date": "2022-08",
+        "start_date": "2022-03",
+        "title": {
+          "name": "software engineer",
+          "class": "research_and_development",
+          "role": "engineering",
+          "sub_role": "software",
+          "levels": []
+        },
+        "is_primary": false
+      }
+    ],
+    "education": [
+      {
+        "school": {
+          "name": "savitribai phule pune university",
+          "type": "post-secondary institution",
+          "id": "8JDc2UkYOmzGbaLg5DK22A_0",
+          "location": {
+            "name": "pune, maharashtra, india",
+            "locality": "pune",
+            "region": "maharashtra",
+            "country": "india",
+            "continent": "asia"
+          },
+          "linkedin_url": "linkedin.com/school/university-of-pune",
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": "15094398",
+          "website": "unipune.ac.in",
+          "domain": "unipune.ac.in"
+        },
+        "degrees": [
+          "masters",
+          "master of business administration"
+        ],
+        "start_date": "2023",
+        "end_date": "2025",
+        "majors": [
+          "project management"
+        ],
+        "minors": [],
+        "gpa": null
+      },
+      {
+        "school": {
+          "name": "sinhgad college of engineering",
+          "type": "post-secondary institution",
+          "id": "lnGgmM1Rk9iams6r2fWRpA_0",
+          "location": {
+            "name": "pune, maharashtra, india",
+            "locality": "pune",
+            "region": "maharashtra",
+            "country": "india",
+            "continent": "asia"
+          },
+          "linkedin_url": "linkedin.com/school/sinhgad-college-of-engineering",
+          "facebook_url": null,
+          "twitter_url": null,
+          "linkedin_id": "15122400",
+          "website": "sinhgad.edu",
+          "domain": "sinhgad.edu"
+        },
+        "degrees": [
+          "bachelors",
+          "bachelor of engineering"
+        ],
+        "start_date": "2018",
+        "end_date": "2021",
+        "majors": [
+          "telecommunications",
+          "engineering",
+          "electronics"
+        ],
+        "minors": [],
+        "gpa": null
+      }
+    ],
+    "profiles": [
+      {
+        "network": "linkedin",
+        "id": "818359359",
+        "url": "linkedin.com/in/manasi-kale-mansi2806",
+        "username": "manasi-kale-mansi2806"
+      }
+    ],
+    "dataset_version": "32.2"
+  }
+}
